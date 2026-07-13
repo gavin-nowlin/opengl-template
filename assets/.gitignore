@@ -1,0 +1,36 @@
+# 3D Models
+*.obj
+*.fbx
+*.glb
+*.gltf
+*.stl
+*.blend
+*.blend1
+*.dae
+*.3ds
+*.max
+*.ply
+*.bin
+*.gltf
+
+## 3D Model Directory
+3d-models/
+
+# Audio
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Large/raw textures
+*.exr
+*.hdr
+*.tga
+*.dds
+*.psd
+*.xcf
+
+# Video
+*.mp4
+*.avi
+*.mov
